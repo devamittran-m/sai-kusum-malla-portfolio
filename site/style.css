@@ -9,7 +9,7 @@ body{margin:0;background:var(--bg);color:var(--text);font:400 17px/1.7 Hanken,"A
 img{display:block;width:100%;height:auto;background:#eeeee2}
 a{color:inherit}
 h1,h2,h3,.name,.say,.title{font-family:Forum,"Times New Roman",serif;font-weight:400;color:var(--ink);line-height:1.08;margin:0;text-wrap:balance}
-p{margin:0 0 1.1em}
+p{margin:0 0 1.1em;text-wrap:pretty}
 :focus-visible{outline:2px solid var(--ink);outline-offset:4px}
 .skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;padding:10px;z-index:20}
 .title{font-size:clamp(2.7rem,7vw,6.4rem);text-align:center;text-transform:uppercase;letter-spacing:.01em}
@@ -28,7 +28,7 @@ p{margin:0 0 1.1em}
 .home .head:not(.solid) .name{color:#fff}
 /* home */
 .hero{display:block;position:relative;height:100svh;overflow:hidden;color:#fff;text-decoration:none}
-.hero img{height:100%;object-fit:cover;object-position:49% 42%;animation:settle 2.4s cubic-bezier(.2,.7,.2,1) both}
+.hero img{height:100%;object-fit:cover;object-position:49% 6%;animation:settle 2.4s cubic-bezier(.2,.7,.2,1) both}
 @keyframes settle{from{transform:scale(1.07)}}
 .hero span{position:absolute;inset:auto 0 0;padding:90px 20px 34px;text-align:center;font:400 clamp(1.3rem,2vw,1.8rem)/1.2 Forum,serif;background:linear-gradient(#0000,#0008)}
 .hello{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr);gap:clamp(36px,7vw,120px);align-items:center;max-width:1320px;margin:0 auto;padding:var(--gap) var(--side)}
@@ -61,7 +61,7 @@ main>.title{padding:clamp(40px,6vw,90px) var(--side)}
 .intro{max-width:860px;margin:0 auto;text-align:center;padding:clamp(56px,8vw,120px) var(--side) var(--gap)}
 .intro .title{margin-bottom:.5em}
 .intro>p{max-width:60ch;margin-inline:auto;font-size:1.08rem}
-dl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px 28px;margin:44px 0 0;padding-top:34px;border-top:1px solid var(--rule)}
+dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:22px 28px;margin:44px 0 0;padding-top:34px;border-top:1px solid var(--rule)}
 dt{font-size:.92rem;color:#667052}dd{margin:0;color:var(--ink);font-weight:600;line-height:1.4}
 .z{display:block;width:100%;border:0;padding:0;background:none;cursor:zoom-in}
 .looks{display:grid;gap:clamp(40px,7vw,120px)}
@@ -124,7 +124,7 @@ dialog p{margin:0;padding:12px 20px 18px;text-align:center;min-height:58px}
  .off .z:last-child{width:64vw;margin-left:auto;padding-right:20px}.right .z:last-child{margin:0 auto 0 0;padding:0 0 0 20px}.right .z:first-child{order:0}
  .trio{grid-template-columns:repeat(2,minmax(0,1fr))}.trio .z:first-child{grid-column:1/-1}
  .proc>div{grid-template-columns:minmax(0,1fr)}
- dl{grid-template-columns:repeat(2,minmax(0,1fr))}
+ dl{grid-template-columns:repeat(auto-fit,minmax(130px,1fr))}
  .job{grid-template-columns:minmax(0,1fr)}.skills{columns:1}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}@view-transition{navigation:none}}
